@@ -132,7 +132,6 @@ screenshots/
 !src/assets/*.webp
 
 # Documentation (keep only essential)
-docs/
 *.md
 !README.md
 
