@@ -115,22 +115,6 @@ temp/
 src-tauri/target/
 src-tauri/Cargo.lock
 
-# APK files
-*.apk
-
-# Screenshots and media
-screenshots/
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.webp
-!src/assets/*.png
-!src/assets/*.jpg
-!src/assets/*.jpeg
-!src/assets/*.gif
-!src/assets/*.webp
-
 # Documentation (keep only essential)
 *.md
 !README.md
